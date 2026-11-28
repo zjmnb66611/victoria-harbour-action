@@ -1,0 +1,15 @@
+香港网页游戏地图
+
+建筑轮廓和高度数据 © 香港特别行政区政府地政总署
+Building data © The Government of the Hong Kong Special Administrative Region, Lands Department
+香港空间数据共享平台 https://portal.csdi.gov.hk/
+
+道路、广场和部分公园数据 © OpenStreetMap contributors
+Open Database License (ODbL) https://www.openstreetmap.org/copyright
+道路侧边灯具、车道线和部分高架坡度使用数据驱动的近似建模。
+
+地表分类 ESA WorldCover 2021 https://esa-worldcover.org/
+海拔和地形数据基于 Copernicus DEM GLO-30
+Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+
+地表使用地类顶点色。原渲染工程的卫星底图、室内几何、云海体积材质和影视灯光未打包入游戏地图。可在原 Blender 工程中继续编辑它们。
